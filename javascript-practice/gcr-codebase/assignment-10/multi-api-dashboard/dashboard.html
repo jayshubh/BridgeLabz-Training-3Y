@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Multi-API Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; }
+    .cards { display: flex; gap: 20px; }
+    .card { flex: 1; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+    .warning { color: #b45309; }
+  </style>
+</head>
+<body>
+  <h1>Dashboard</h1>
+  <p id="warning"></p>
+  <div class="cards">
+    <div class="card"><h2>Users</h2><strong id="users">Loading...</strong></div>
+    <div class="card"><h2>Orders</h2><strong id="orders">Loading...</strong></div>
+    <div class="card"><h2>Products</h2><strong id="products">Loading...</strong></div>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>

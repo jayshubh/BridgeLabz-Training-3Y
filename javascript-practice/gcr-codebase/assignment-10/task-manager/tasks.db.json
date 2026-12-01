@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Complete JavaScript practice", "priority": "high", "completed": false },
+    { "id": 2, "title": "Review pull request", "priority": "medium", "completed": true },
+    { "id": 3, "title": "Buy groceries", "priority": "low", "completed": false },
+    { "id": 4, "title": "Prepare meeting notes", "priority": "medium", "completed": false },
+    { "id": 5, "title": "Submit assignment", "priority": "high", "completed": true }
+  ]
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; }
+    select { padding: 8px; }
+    .task { border-bottom: 1px solid #ddd; padding: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>Task Manager</h1>
+  <select id="filter">
+    <option value="">All Tasks</option>
+    <option value="priority=low">Low Priority</option>
+    <option value="priority=medium">Medium Priority</option>
+    <option value="priority=high">High Priority</option>
+    <option value="completed=true">Completed</option>
+  </select>
+  <div id="taskList"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="task-manager.js"></script>
+</body>
+</html>
